@@ -1,0 +1,32 @@
+
+
+.pagination .page-link {
+  color: #dc3545;                
+  border: 1px solid #dc3545;
+  background-color: #fff;
+}
+
+.pagination .page-link:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.pagination .page-item.active .page-link {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  color: #fff;
+}
+
+.pagination .page-item.disabled .page-link {
+  color: #f1aeb5;
+  border-color: #f1aeb5;
+  background-color: #fff;
+  cursor: not-allowed;
+}
+
+.pagination .page-link {
+  border-radius: 6px;
+}
+.pagination {
+  gap: 4px;
+}
